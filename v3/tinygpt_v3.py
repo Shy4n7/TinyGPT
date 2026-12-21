@@ -94,7 +94,7 @@ class TransformerBlock(nn.Module):
 
 class TinyGPT(nn.Module):
     """
-    TinyGPT V3 model (~6.3M parameters).
+    TinyGPT V3 model (~6.4M parameters).
     """
     def __init__(
         self, 

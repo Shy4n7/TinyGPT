@@ -95,7 +95,7 @@ class TransformerBlock(nn.Module):
 
 class TinyGPT(nn.Module):
     """
-    TinyGPT V1 model (~129k parameters).
+    TinyGPT V1 model (112,577 parameters).
     """
     def __init__(self, vocab_size, embedding_dim=64, num_heads=4, num_blocks=2, max_sequence_length=64, hidden_dim=256):
         super().__init__()
