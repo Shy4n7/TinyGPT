@@ -1,14 +1,14 @@
 # V3: TinyGPT - Scaling & Regularization Experiments
 
 ## Why I Built V3
-After seeing V2 improve in quality but start to overfit, I wanted to scale up to a **6.3M parameter model** while tackling two key learning objectives:
+After seeing V2 improve in quality but start to overfit, I wanted to scale up to a **6.4M parameter model** while tackling two key learning objectives:
 1. **Preventing Overfitting**: Using dropout and weight decay.
 2. **Improving Training Speed & Memory Efficiency**: Switching to step-based training and Automatic Mixed Precision (AMP).
 
 ---
 
 ## Architectural Scaling
-- **Parameters**: 6,384,705 (~6.3M parameters)
+- **Parameters**: 6,384,705 (~6.4M parameters)
 - **Embedding Dim ($d_{model}$)**: 256
 - **Attention Heads ($h$)**: 16
 - **Blocks ($N$)**: 8
@@ -43,7 +43,7 @@ After seeing V2 improve in quality but start to overfit, I wanted to scale up to
 
 | Feature / Metric | V1 (Small) | V2 (Scaled) | V3 (Larger Model) |
 |:---|:---:|:---:|:---:|
-| **Parameters** | 112k | 818k | **6.3M** |
+| **Parameters** | 112k | 818k | **6.4M** |
 | **Embedding Dim** | 64 | 128 | 256 |
 | **Heads / Layers** | 4 / 2 | 8 / 4 | 16 / 8 |
 | **Context Length** | 64 | 64 | 128 |
